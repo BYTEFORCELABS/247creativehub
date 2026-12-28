@@ -5,7 +5,7 @@
  */
 
 export const contact = {
-  email: 'agu.desmond@gmail.com',
+  email: 'info@247creativehub.com',
   whatsappDisplay: '07474 736418',
   whatsappIntl: '447474736418',
   location: 'Glasgow, Scotland',
